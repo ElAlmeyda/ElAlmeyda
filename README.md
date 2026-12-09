@@ -1,6 +1,13 @@
 # ¡Hola! Soy Dario 👋
 
-Desarrollador autónomo en España, construyendo aplicaciones móviles e integraciones web.
+Trabajador autónomo en España — desarrollo aplicaciones y contenido digital bajo la marca **Almeyda Studio**.
+
+## 🎬 Almeyda Studio
+
+Estudio independiente centrado en dos líneas de trabajo:
+
+- **Desarrollo de apps y webs** — aplicaciones móviles híbridas (Ionic/Angular), integraciones con Firebase y páginas web a medida.
+- **Edición de vídeo para redes sociales** — Reels, TikTok y YouTube Shorts: recorte y quitado de silencios, formato vertical 9:16, subtitulado palabra por palabra, normalización de audio y miniaturas.
 
 ## 🚀 En lo que estoy trabajando
 
