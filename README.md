@@ -1,23 +1,25 @@
-# ¡Hola! Soy Dario 👋
+# ¡Hola! Soy Dario Almeida 👋
 
-Trabajador autónomo en España — desarrollo aplicaciones y contenido digital bajo la marca **Almeyda Studio**.
+Fundador & Desarrollador Full Stack en **[Almeyda Studio](https://almeydastudio.com)** — desarrollo web, apps móviles e inteligencia artificial para empresas.
 
-## 🎬 Almeyda Studio
+## 🚀 Mis apps
 
-Estudio independiente centrado en dos líneas de trabajo:
+- **[iTattoo](https://apps.apple.com/es/app/itattoo-cliente/id6751168271)** ([Google Play](https://play.google.com/store/apps/details?id=com.iTattoo.app)) — encuentra tu tatuador ideal de forma fácil, profesional y personalizada.
+- **[Blind Dates](https://amorifydate.web.app)** — una nueva forma de vivir el amor y las conexiones reales.
+- **[PetLove](https://almeydastudio.com/proyecto)** — comunidad de mascotas donde nacen amistades y conexiones.
+- **[GymLove](https://almeydastudio.com/proyecto)** — entrenamiento y conexión social dentro de tu gimnasio.
+- **[marco_ojeda](https://github.com/ElAlmeyda/marco_ojeda)** — app de gestión para clínica dental (Ionic + Angular + Firebase).
+- **Club de Tiro Gayria** — gestión digital de clubes de tiro.
 
-- **Desarrollo de apps y webs** — aplicaciones móviles híbridas (Ionic/Angular), integraciones con Firebase y páginas web a medida.
-- **Edición de vídeo para redes sociales** — Reels, TikTok y YouTube Shorts: recorte y quitado de silencios, formato vertical 9:16, subtitulado palabra por palabra, normalización de audio y miniaturas.
-
-## 🚀 En lo que estoy trabajando
-
-- **[marco_ojeda](https://github.com/ElAlmeyda/marco_ojeda)** — App de gestión para clínica dental, construida con Ionic + Angular y Firebase.
-- Políticas de privacidad y condiciones de uso para apps publicadas ([privacidad](https://github.com/ElAlmeyda/privacidad), [Politicas](https://github.com/ElAlmeyda/Politicas)).
+Más proyectos en [almeydastudio.com/proyecto](https://almeydastudio.com/proyecto).
 
 ## 🛠️ Stack
 
-`TypeScript` · `Angular` · `Ionic` · `Firebase` · `Java` · `Ruby on Rails` · `PHP`
+`Angular` · `Ionic` · `Firebase` · `Node.js` · `Python` · `OpenAI` · `TensorFlow` · `TypeScript` · `Swift` · `Kotlin` · `Figma` · `WordPress` · `Wix`
 
-## 📫 Contacto
+## 📫 Contacto y enlaces
 
-almeyda.dw.studio@gmail.com
+- 🌐 [almeydastudio.com](https://almeydastudio.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/dario-almeida-garc%C3%ADa-073535235)
+- 📷 [Instagram](https://www.instagram.com/almeyda.studio)
+- ✉️ almeyda.dw.studio@gmail.com
