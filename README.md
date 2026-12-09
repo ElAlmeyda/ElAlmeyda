@@ -1,6 +1,20 @@
 # ¡Hola! Soy Dario Almeida 👋
 
-Fundador & Desarrollador Full Stack en **[Almeyda Studio](https://almeydastudio.com)** — desarrollo web, apps móviles e inteligencia artificial para empresas.
+Fundador & Desarrollador Full Stack en **[Almeyda Studio](https://almeydastudio.com)** — desarrollo web, apps móviles e inteligencia artificial para empresas y emprendedores.
+
+Apasionado por la tecnología, con experiencia llevando productos digitales desde la idea hasta producción: webs, apps nativas/híbridas y automatizaciones con IA que resuelven problemas reales de negocio.
+
+## 💻 Qué hago
+
+- **Web** — páginas y plataformas a medida, desde landing pages hasta sistemas de gestión completos (WordPress, Wix o desarrollo propio).
+- **Apps** — aplicaciones móviles iOS/Android con Ionic, Angular, Swift y Kotlin, publicadas en App Store y Google Play.
+- **Inteligencia artificial** — agentes y bots que automatizan procesos reales: desde atención al cliente hasta facturación y gestión de contenido en redes sociales, usando OpenAI, Python y TensorFlow.
+
+## 🤖 Algunos proyectos de IA
+
+- **Agente Bot iTattoo** — automatiza la conexión entre clientes y tatuadores, haciendo el proceso más eficiente y escalable.
+- **SocialFlow IA** — gestión automatizada de redes sociales, donde el contenido se genera y publica solo.
+- **Bot de Facturación (Transporte Gonzalez Cazorla)** — sistema que registra en Google Sheets, genera facturas en PDF y permite consultar todo por Telegram en lenguaje natural.
 
 ## 🚀 Mis apps
 
